@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sobre Nosotros - Mi pagina de Test</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo">Pagina de Test</a>
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="about.html" class="nav-link active">Sobre Nosotros</a>
+    </div>
+    <div class="nav-right">
+      <span id="userName" class="user-name"></span>
+      <button id="loginBtn" class="icon-btn" title="Login">
+        <span class="login-icon">🔒</span>
+      </button>
+    </div>
+  </nav>
+  <main>
+    <section id="about">
+      <h1>- Sobre Nosotros - </h1>
+      <p>Somos un equipo apasionado por el desarrollo web, enfocado en crear interfaces simples, modernas y funcionales.</p>
+      <p>Este sitio tiene como propósito demostrar la integración de modales, alertas dinámicas y un diseño adaptable.</p>
+    </section>
+  </main>
+
+    <!-- Footer -->
+  <footer>
+    <h2>Brandon Javier Becerra Davila - 21/10/2025</h2>
+  </footer>
+   
+    <!-- Modal de Login -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Iniciar Sesión</h2>
+      <form id="formLogin">
+        <input type="text" id="login" placeholder="Usuario" required>
+        <input type="password" id="password" placeholder="Contraseña" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
